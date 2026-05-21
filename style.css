@@ -1,0 +1,172 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+}
+
+body {
+    font-family: 'Poppins', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+    background: linear-gradient(135deg, #857662 40%, #675947 60%);
+    color: #3d3121;
+    line-height: 1.6;
+    padding: 2rem 1rem;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+header {
+    text-align: center;
+    background-color: #eaddca;
+    -webkit-backdrop-filter: blur(12px);
+    backdrop-filter: blur(12px);
+    border-radius: 20px;
+    padding: 2rem 1.5rem;
+    margin-bottom: 2rem;
+    box-shadow: 0 20px 35px -10px rgba(0, 0, 0, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+header img {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #857662;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+    margin-bottom: 1rem;
+    transition: transform 0.3s ease;
+}
+
+header img:hover {
+    transform: scale(1.05);
+}
+
+section {
+    background-color: #eaddca;
+    -webkit-backdrop-filter: blur(12px);
+    backdrop-filter: blur(12px);
+    border-radius: 20px;
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+    box-shadow: 0 20px 35px -10px rgba(0, 0, 0, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+section p {
+    margin-top: 0.75rem;
+    color: #3d3121;
+}
+
+section h2{
+    font-size: 1.8rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 4px solid #675947;
+    display: inline-block;
+    color: #3d3121;
+}
+
+section ul {
+    list-style: none;
+    margin-top: 0.5rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+section ul li {
+    background-color: #675947;
+    color: #fff;
+    padding: 0.5rem 1.2rem;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+section ul li:hover {
+    background-color: #857662;
+    color: #fff;
+    border-color: #857662;
+    transform: scale(1.05);
+}
+
+section:last-of-type p{
+    margin: 0.75rem 0;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+}
+
+section a {
+    color: #3d3121;
+    text-decoration: none;
+    font-weight: 500;
+    border-bottom: 2px solid transparent;
+    transition: 0.3s;
+}
+
+section a:hover {
+    border-bottom: 2px solid #3d3121;
+    color: #807555; 
+}
+
+section:last-of-type p:first-of-type::before { 
+    content: "✉️ ";                /* tambahkan emoji/unicode envelope di depan teks */ 
+    font-size: 1.2rem;             /* ukuran ikon sedikit lebih besar */ 
+} 
+/* Ikon GitHub pada paragraf kedua di section terakhir */ 
+section:last-of-type p:last-of-type::before { 
+    content: "🐙 ";                /* tambahkan ikon gurita (GitHub) */ 
+    font-size: 1.2rem; 
+}
+
+footer {
+    text-align: center;
+    padding: 1rem;
+    background: rgba(255, 255, 255, 0.5);
+    border-radius: 60px;
+    font-size: 0.9rem;
+    color: #3d3121;
+    border: 1px solid rgba(255, 255, 255, 0.6);
+}
+
+
+
+/* ---------- RESPONSIVE (Mobile) ---------- */ 
+@media (max-width: 640px) { 
+    body { 
+        padding: 1rem;
+    } 
+    header h1 { 
+        font-size: 1.6rem;
+    }
+    section { 
+        padding: 1.2rem; 
+    }
+    section ul li { 
+        font-size: 0.85rem;
+        padding: 0.4rem 1rem;
+    } 
+    header img { 
+        width: 100px;
+        height: 100px; 
+    } 
+} 
+
+/* ---------- ANIMASI & SMOOTH SCROLL ---------- */ 
+html { 
+    scroll-behavior: smooth;
+} 
+
+hr {
+    margin: 1rem 0;
+    border: none;
+    height: 1px;
+    background: linear-gradient(to right, transparent, #3d3121, transparent); 
+}
